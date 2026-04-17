@@ -1,0 +1,22 @@
+
+h1{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+ font-style: italic;
+ color: violet;
+}
+
+button{
+  background-color: rgb(193, 225, 236);
+  font-style: italic;
+}
+
+footer{
+  background-color: violet;
+  font-family: sans-serif;
+  height: 300px;
+}
+input{
+  background-color: rgb(193, 225, 236);
+  font-style: italic;
+ 
+}
